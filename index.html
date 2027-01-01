@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrellisCodec</title><link rel="stylesheet" href="assets/style.css"></head><body><main>
+<h1>Trellis-Coded Diffusion for Screen Content Image Compression at Ultra-Low Bitrates</h1>
+<section id="compare"><h2>Visual Comparison</h2>
+<div class="thumbs" id="thumbs"></div>
+<div class="row"><span>Bitrate of TrellisCodec (bpp)</span><span id="rates" class="seg"></span><span id="views" class="seg"></span></div>
+<div class="viewer" id="viewer"><canvas id="can"></canvas></div>
+<div class="row"><label>Left <select id="L"></select></label><label>Right <select id="R"></select></label><button id="play">Pause</button><button id="out" aria-label="zoom out">−</button><button id="in" aria-label="zoom in">+</button></div>
+<p class="cap">Each compared method is shown at its lowest available bitrate that is not lower than that of TrellisCodec, or at its highest bitrate if it does not reach that of TrellisCodec. Bitrates and CERs are computed over the full image.</p>
+<div class="grid" id="grid"></div></section>
+<section><h2>Rate-Distortion Performance</h2><img src="media/fig/rd.webp" alt="Rate-distortion curves on SCID, WebUI, SCI1K, and SIQAD"></section>
+<section><h2>Framework</h2><img src="media/fig/framework.webp" alt="Framework of TrellisCodec"></section>
+</main><script src="assets/cmp.js"></script><script src="assets/app.js"></script></body></html>
